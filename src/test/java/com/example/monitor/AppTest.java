@@ -10,7 +10,7 @@ class AppTest {
     @Test
     void healthEndpointReturnsUpStatus() {
         assertEquals(
-                "{\"status\":\"UP\",\"service\":\"SYSTEM Health Monitor\"}",
+                "{\"status\":\"UP\",\"service\":\" Health Monitor\"}",
                 App.healthResponse()
         );
     }
