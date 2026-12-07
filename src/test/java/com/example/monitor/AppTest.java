@@ -1,3 +1,4 @@
+
 package com.example.monitor;
 
 import org.junit.jupiter.api.Test;
@@ -9,16 +10,20 @@ class AppTest {
 
     @Test
     void healthEndpointReturnsUpStatus() {
+
         assertEquals(
-                "{\"status\":\"UP\",\"service\":\" Health Monitor\"}",
-                App.healthResponse()
+            "{\"status\":\"UP\",\"service\":\"Infrastructure Health Monitor\"}",
+            App.healthResponse()
         );
     }
 
     @Test
     void statusEndpointReturnsRunningStatus() {
+
         String response = App.statusResponse();
+
         assertTrue(response.contains("\"status\":\"RUNNING\""));
+
         assertTrue(response.contains("\"version\":\"1.0.0\""));
     }
 }
