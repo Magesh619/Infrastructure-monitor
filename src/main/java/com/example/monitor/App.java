@@ -29,7 +29,7 @@ public class App {
         server.createContext("/health", exchange -> sendJson(exchange, healthResponse()));
         server.createContext("/api/status", exchange -> sendJson(exchange, statusResponse()));
         server.createContext("/", exchange -> sendJson(exchange,
-                "{\"message\":\"Infrastructure Health Monitor is running\","
+                "{\"message\":\"Health Monitor is running\","
                         + "\"endpoints\":[\"/health\",\"/api/status\"]}"));
 
         server.setExecutor(Executors.newFixedThreadPool(4));
